@@ -17,3 +17,8 @@
 * User may view other user profiles
 ### 7. Notifications (1 Day)
 * User will receive notifications of comments, likes, & connections
+
+## BONUS
+### Messaging
+### Groups
+### Jobs
