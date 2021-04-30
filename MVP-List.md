@@ -9,8 +9,10 @@
 * User can like/comment on posts 
 ### 5. Connecting w/ Others (1.5 Days)
 * User can connect with other users
-* Users can view their network of connected users
+* User can view their network of connected users
 * Posts made by connected users will show on the user's feed
-### 6. Profile
-* 
+### 6. Profile (2 Days)
+* User may add/edit a profile picture, personal information, experiences & interests
+* User may view their past activity
+* User may view other user profiles
 ### 7. 
