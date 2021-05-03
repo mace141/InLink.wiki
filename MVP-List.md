@@ -16,6 +16,7 @@
 * User can connect with other users
 * User can view their network of connected users
 * Posts made by connected users will show on the user's feed
+* User may search for other users
 ### 6. Likes/Comments (1 Day)
 * User may like or comment on posts
 * User may also like or reply to comments
@@ -26,5 +27,8 @@
 
 ## BONUS
 ### Messaging
+* User may message other users
 ### Groups
+* User may join groups and search for groups
 ### Jobs
+* User may search for job listings
