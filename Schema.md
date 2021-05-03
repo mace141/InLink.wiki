@@ -1,4 +1,5 @@
 # Postgres Database Schema
+
 ## `users`
 |   column_name   | data_type |          details          |
 |:---------------:|:---------:|:-------------------------:|
@@ -9,3 +10,5 @@
 |     location    |   string  |     not null, indexed     |
 |     headline    |   string  |     not null, indexed     |
 |     industry    |   string  |     not null, indexed     |
+
+## `
