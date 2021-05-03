@@ -10,6 +10,8 @@
 |     location    |   string  |     not null, indexed     |
 |     headline    |   string  |     not null, indexed     |
 |     industry    |   string  |     not null, indexed     |
+|    created_at   |  datetime |          not null         |
+|    updated_at   |  datetime |          not null         |
 
 ## `posts`
 | column_name | data_type |             details            |
@@ -19,3 +21,33 @@
 |   user_id   |  integer  | not null, indexed, foreign key |
 |  created_at |  datetime |            not null            |
 |  updated_at |  datetime |            not null            |
+
+## `comments`
+|    column_name    | data_type |             details            |
+|:-----------------:|:---------:|:------------------------------:|
+|         id        |  integer  |      not null, primary key     |
+|        body       |    text   |            not null            |
+|      user_id      |  integer  | not null, indexed, foreign key |
+|      post_id      |  integer  | not null, indexed, foreign key |
+| parent_comment_id |  integer  |      indexed, foreign key      |
+|     created_at    |  datetime |            not null            |
+|     updated_at    |  datetime |            not null            |
+
+## `likes`
+|  column_name  | data_type |             details            |
+|:-------------:|:---------:|:------------------------------:|
+|       id      |  integer  |      not null, primary key     |
+|    user_id    |  integer  | not null, indexed, foreign key |
+|  likeable_id  |  integer  | not null, indexed, foreign key |
+| likeable_type |   string  |            not null            |
+|   created_at  |  datetime |            not null            |
+|   updated_at  |  datetime |            not null            |
+
+## `connections`
+|  column_name | data_type |             details            |
+|:------------:|:---------:|:------------------------------:|
+|      id      |  integer  |      not null, primary key     |
+| connector_id |  integer  | not null, indexed, foreign key |
+| connected_id |  integer  | not null, indexed, foreign key |
+|  created_at  |  datetime |            not null            |
+|  updated_at  |  datetime |            not null            |
