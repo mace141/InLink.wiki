@@ -15,6 +15,7 @@
 |    `updated_at`   |  datetime |          not null         |
 
 * index on `email` & `session_token` `unique: true`
+* index on `name`, `location`, `headline`, `industry`
 
 ## `posts`
 |  column_name  | data_type |             details            |
@@ -24,6 +25,9 @@
 |   `user_id`   |  integer  | not null, indexed, foreign key |
 |  `created_at` |  datetime |            not null            |
 |  `updated_at` |  datetime |            not null            |
+
+* index on `user_id`
+* `user_id` references `users` 
 
 ## `comments`
 |     column_name     | data_type |             details            |
@@ -36,6 +40,11 @@
 |     `created_at`    |  datetime |            not null            |
 |     `updated_at`    |  datetime |            not null            |
 
+* index on `user_id`, `post_id` & `parent_comment_id`
+* `user_id` references `users` 
+* `post_id` references `posts`
+* `parent_comment_id` references `comments`
+
 ## `likes`
 |   column_name   | data_type |             details            |
 |:---------------:|:---------:|:------------------------------:|
@@ -46,6 +55,11 @@
 |   `created_at`  |  datetime |            not null            |
 |   `updated_at`  |  datetime |            not null            |
 
+* index on `user_id` & `likeable_id`
+* `user_id` references `users` 
+* `likeable_id` references `posts` or `comments`
+* `likeable_type` values will be `post` or `comment`
+
 ## `connections`
 |   column_name  | data_type |             details            |
 |:--------------:|:---------:|:------------------------------:|
@@ -55,6 +69,9 @@
 |  `created_at`  |  datetime |            not null            |
 |  `updated_at`  |  datetime |            not null            |
 
+* index on `connector_id` & `connected_id`
+* `connect_id` & `connected_id` both reference `users`
+
 ## `tags`
 |   column_name   | data_type |             details            |
 |:---------------:|:---------:|:------------------------------:|
@@ -63,5 +80,10 @@
 |   `tagged_id`   |  integer  | not null, indexed, foreign key |
 |  `taggable_id`  |  integer  | not null, indexed, foreign key |
 | `taggable_type` |   string  |            not null            |
-|   `created_at`  | datetime  |            not null            |
+|   `created_at`  |  datetime |            not null            |
 |   `updated_at`  |  datetime |            not null            |
+
+* index on `tagger_id`, `tagged_id` & `taggable_id`
+* `tagger_id` & `tagged_id` reference `users`
+* `taggable_id` references `posts` or `comments`
+* `taggable_type` values will be `post` or `comment`
