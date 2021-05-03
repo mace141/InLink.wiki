@@ -76,14 +76,13 @@
 |   column_name   | data_type |             details            |
 |:---------------:|:---------:|:------------------------------:|
 |       `id`      |  integer  |      not null, primary key     |
-|   `tagger_id`   |  integer  | not null, indexed, foreign key |
 |   `tagged_id`   |  integer  | not null, indexed, foreign key |
 |  `taggable_id`  |  integer  | not null, indexed, foreign key |
 | `taggable_type` |   string  |            not null            |
 |   `created_at`  |  datetime |            not null            |
 |   `updated_at`  |  datetime |            not null            |
 
-* index on `tagger_id`, `tagged_id` & `taggable_id`
-* `tagger_id` & `tagged_id` reference `users`
+* index on `tagged_id` & `taggable_id`
+* `tagged_id` references `users`
 * `taggable_id` references `posts` or `comments`
 * `taggable_type` values will be `post` or `comment`
