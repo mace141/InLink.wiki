@@ -11,4 +11,11 @@
 |     headline    |   string  |     not null, indexed     |
 |     industry    |   string  |     not null, indexed     |
 
-## `
+## `posts`
+| column_name | data_type |             details            |
+|-----------|:---------:|:------------------------------:|
+|      id     |  integer  |      not null, primary key     |
+|     body    |    text   |            not null            |
+|   user_id   |  integer  | not null, indexed, foreign key |
+|  created_at |  datetime |            not null            |
+|  updated_at |  datetime |            not null            |
