@@ -71,7 +71,8 @@
 
 * index on `connector_id` & `connected_id`
 * `connect_id` & `connected_id` both reference `users`
-## 
+
+## BONUS
 ## `tags`
 |   column_name   | data_type |             details            |
 |:---------------:|:---------:|:------------------------------:|
