@@ -17,6 +17,21 @@
 * index on `email` & `session_token` `unique: true`
 * index on `name`, `location`, `headline`, `industry`
 
+## `experiences`
+|   column_name   | data_type |        details        |
+|:---------------:|:---------:|:---------------------:|
+|        id       |  integer  | not null, primary key |
+|      title      |   string  |        not null       |
+| employment_type |   string  |                       |
+|     company     |   string  |        not null       |
+|     location    |   string  |                       |
+|    start_date   |  datetime |        not null       |
+|     end_date    |  datetime |                       |
+|     headline    |   string  |                       |
+|   description   |    text   |                       |
+|    created_at   |  datetime |        not null       |
+|    updated_at   |  datetime |        not null       |
+
 ## `posts`
 |  column_name  | data_type |             details            |
 |:-------------:|:---------:|:------------------------------:|
