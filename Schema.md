@@ -66,6 +66,7 @@
 |      `id`      |  integer  |      not null, primary key     |
 | `connector_id` |  integer  | not null, indexed, foreign key |
 | `connected_id` |  integer  | not null, indexed, foreign key |
+|   `accepted`   |  boolean  |    not null, default: false    |
 |  `created_at`  |  datetime |            not null            |
 |  `updated_at`  |  datetime |            not null            |
 
