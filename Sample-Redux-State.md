@@ -51,7 +51,7 @@
         endDate: null,
         industry: 'Food',
         headline: 'Best Baker in NY',
-        description: 'I baked everything from cookies to bagels.'
+        description: 'I baked everything from bagels to souffle.'
       }
     },
     education: {
