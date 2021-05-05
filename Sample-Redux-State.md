@@ -4,21 +4,24 @@
     users: {
       1: {
         id: 1,
-        name: 'Daniel Wu',
+        fname: 'Daniel',
+        lname: 'Wu',
         headline: 'CTO at AlgoLand',
         location: 'Staten Island, NY, United States',
         summary: 'Code. Eat. Sleep. Repeat.'
       },
       2: {
         id: 2,
-        name: 'Abraham Lincoln',
+        fname: 'Abraham',
+        lname: 'Lincoln',
         headline: '16th President of the United States',
         location: 'Kentucky, NY, United States',
         summary: null
       },
       20: {
         id: 20,
-        name: 'Bake Reepuff',
+        fname: 'Bake',
+        lname: 'Reepuff',
         headline: 'Best Baker in NY'
         // maybe imageUrl: "image/path"
       }
