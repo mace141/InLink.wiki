@@ -22,19 +22,19 @@
 ## `experiences`
 |   column_name   | data_type |        details        |
 |:---------------:|:---------:|:---------------------:|
-|        id       |  integer  | not null, primary key |
-|     user_id     |  integer  | not null, foreign key |
-|      title      |   string  |        not null       |
-| employment_type |   string  |                       |
-|     company     |   string  |        not null       |
-|     location    |   string  |                       |
-|    start_date   |  datetime |        not null       |
-|     end_date    |  datetime |                       |
-|     industry    |   string  |                       |
-|     headline    |   string  |                       |
-|   description   |    text   |                       |
-|    created_at   |  datetime |        not null       |
-|    updated_at   |  datetime |        not null       |
+|       `id`      |  integer  | not null, primary key |
+|    `user_id`    |  integer  | not null, foreign key |
+|     `title`     |   string  |        not null       |
+|`employment_type`|   string  |                       |
+|    `company`    |   string  |        not null       |
+|    `location`   |   string  |                       |
+|   `start_date`  |  datetime |        not null       |
+|    `end_date`   |  datetime |                       |
+|    `industry`   |   string  |                       |
+|    `headline`   |   string  |                       |
+|  `description`  |    text   |                       |
+|   `created_at`  |  datetime |        not null       |
+|   `updated_at`  |  datetime |        not null       |
 
 * `user_id` references `users`
 * `employment_type` will be included in `[null, 'full-time', 'part-time', 'self-employed', 'freelance', 'contract', 'internship', 'apprenticeship', 'seasonal']`
@@ -44,18 +44,18 @@
 ## `education`
 | column_name | data_type |        details        |
 |:-----------:|:---------:|:---------------------:|
-|      id     |  integer  | not null, primary key |
-|   user_id   |  integer  | not null, foreign key |
-|    school   |   string  |        not null       |
-|    degree   |   string  |                       |
-|    field    |   string  |                       |
-|  start_year |  integer  |                       |
-|   end_year  |  integer  |                       |
-|    grade    |   string  |                       |
-|  activities |    text   |                       |
-| description |    text   |                       |
-|  created_at |  datetime |        not null       |
-|  updated_at |  datetime |        not null       |
+|     `id`    |  integer  | not null, primary key |
+|  `user_id`  |  integer  | not null, foreign key |
+|   `school`  |   string  |        not null       |
+|   `degree`  |   string  |                       |
+|   `field`   |   string  |                       |
+| `start_year`|  integer  |                       |
+|  `end_year` |  integer  |                       |
+|   `grade`   |   string  |                       |
+| `activities`|    text   |                       |
+|`description`|    text   |                       |
+| `created_at`|  datetime |        not null       |
+| `updated_at`|  datetime |        not null       |
 
 * `user_id` references `users`
 
