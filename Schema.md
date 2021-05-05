@@ -11,10 +11,11 @@
 |     `location`    |   string  |     not null, indexed     |
 |     `headline`    |   string  |     not null, indexed     |
 |     `industry`    |   string  |     not null, indexed     |
+|     `summary`     |    text   |                           |
 |    `created_at`   |  datetime |          not null         |
 |    `updated_at`   |  datetime |          not null         |
 
-* index on `email` & `session_token` `unique: true`
+* index on `email` & `session_token`, `unique: true`
 * index on `name`, `location`, `headline`, `industry`
 
 ## `experiences`
