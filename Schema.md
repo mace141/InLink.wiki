@@ -27,7 +27,7 @@
 |     company     |   string  |        not null       |
 |     location    |   string  |                       |
 |    start_date   |  datetime |        not null       |
-|     end_date    |  datetime | default: present date |
+|     end_date    |  datetime |                       |
 |     industry    |   string  |                       |
 |     headline    |   string  |                       |
 |   description   |    text   |                       |
@@ -37,6 +37,25 @@
 * `user_id` references `users`
 * `employment_type` will be included in `[null, 'full-time', 'part-time', 'self-employed', 'freelance', 'contract', 'internship', 'apprenticeship', 'seasonal']`
 * `industry` will be included in an array of industries
+* if `end_date` is null, then it means present date
+
+## `education`
+| column_name | data_type |        details        |
+|:-----------:|:---------:|:---------------------:|
+|      id     |  integer  | not null, primary key |
+|   user_id   |  integer  | not null, foreign key |
+|    school   |   string  |        not null       |
+|    degree   |   string  |                       |
+|    field    |   string  |                       |
+|  start_year |  integer  |                       |
+|   end_year  |  integer  |                       |
+|    grade    |   string  |                       |
+|  activities |    text   |                       |
+| description |    text   |                       |
+|  created_at |  datetime |        not null       |
+|  updated_at |  datetime |        not null       |
+
+* `user_id` references `users`
 
 ## `posts`
 |  column_name  | data_type |             details            |
