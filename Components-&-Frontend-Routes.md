@@ -1,2 +1,39 @@
-* hello
-  * hi
+## Components
+* `Root`
+  * `App`
+    * `Header`
+      * `LeftNavBar`
+        * `SearchBar`
+      * `RightNavBar`
+        * `NavButtons`
+    * `Main`
+      * `Feed`
+        * `UserSideBar`
+        * `PostsIndex`
+          * `PostForm`
+          * `PostItem`
+            * `PostDetail`
+            * `CommentForm`
+            * `CommentIndex`
+              * `CommentItem`
+                * `Like`
+                * `ReplyForm`
+        * `RightSideBar`
+      * `Profile`
+        * `User`
+          * `UserDetail`
+          * `Activity`
+          * `ExperienceIndex`
+            * `ExperienceItem`
+          * `EducationIndex`
+            * `EducationItem`
+        * `SuggestedConnectionsIndex`
+          * `SuggestedConnectionsItem`
+      * `Network`
+        * `ConnectionsSideBar`
+        * `InvitationIndex`
+          * `InvitationItem`
+        * `SuggestedConnectionsIndex`
+          * `SuggestedConnectionsItem`
+        * `ConnectionsIndex`
+          * `ConnectionsItem`
