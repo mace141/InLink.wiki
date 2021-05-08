@@ -4,7 +4,7 @@
 # API Endpoints
 
 ### `users`
-* `GET /api/users` - fetches users' information
+* `GET /api/users/:id` - fetches user's information (for profile page, post, or comment)
 * `POST /api/users` - adds user to database after signup
 * `PATCH /api/users` - updates user information
 * `DELETE /api/users` - deletes user account (cannot delete demo user, but can delete new user)
