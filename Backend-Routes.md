@@ -38,7 +38,7 @@
 * `POST /api/likes` - adds like to post or comment
 * `DELETE /api/likes` - removes like from post or comment
 
-## `connections`
+### `connections`
 * `GET /api/` - fetches user's connections
 * `POST /api/` - creates connection request
 * `DELETE /api/` - removes/rejects connection
