@@ -49,6 +49,7 @@
       * `NameForm`
       * `LocationForm`
       * `JobForm`
+      * `StudentForm`
 
 Maybe duck-type `CommentForm` with `ReplyForm` & `SuggestedConnectionsIndex` with `ConnectionsIndex` instead of two different components for each
 
