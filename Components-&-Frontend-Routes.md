@@ -61,9 +61,10 @@ Maybe duck-type `CommentForm` with `ReplyForm` & `SuggestedConnectionsIndex` wit
 * `/signup`
   * `SignUp`
     * `LoginForm`
-    * `NameForm`
-    * `LocationForm`
-    * `JobForm` 
+    * `/signup/name` `NameForm`
+    * `/signup/location` `LocationForm`
+    * `/signup/job` `JobForm` 
+    * `/signup/student` `StudentForm` (users will have option to fill this form instead of `JobForm` if they are students)
 
 ## Logged In 
 * `Header` and `Main` will always be displayed
