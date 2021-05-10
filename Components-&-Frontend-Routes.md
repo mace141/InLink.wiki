@@ -61,7 +61,7 @@ Maybe duck-type `CommentForm` with `ReplyForm` & `SuggestedConnectionsIndex` wit
   * `LoginForm`
 * `/signup`
   * `SignUp`
-    * `LoginForm`
+    * `/signup/email` `EmailForm`
     * `/signup/name` `NameForm`
     * `/signup/location` `LocationForm`
     * `/signup/job` `JobForm` 
