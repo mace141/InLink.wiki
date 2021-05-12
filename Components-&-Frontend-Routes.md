@@ -12,8 +12,8 @@
       * `SplashContent`
       * `Feed`
         * `UserSideBar`
+        * `PostForm`
         * `PostsIndex`
-          * `PostForm`
           * `PostItem`
             * `PostDetail`
             * `CommentForm`
