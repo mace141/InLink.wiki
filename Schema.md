@@ -63,13 +63,14 @@
 |  column_name  | data_type |             details            |
 |:-------------:|:---------:|:------------------------------:|
 |      `id`     |  integer  |      not null, primary key     |
-|     `body`    |    text   |            not null            |
+|     `body`    |    text   |                                |
 |   `user_id`   |  integer  | not null, indexed, foreign key |
 |  `created_at` |  datetime |            not null            |
 |  `updated_at` |  datetime |            not null            |
 
 * index on `user_id`
 * `user_id` references `users` 
+* users may post text or photo/video
 
 ## `comments`
 |     column_name     | data_type |             details            |
