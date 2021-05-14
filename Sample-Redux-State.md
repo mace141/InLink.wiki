@@ -165,7 +165,7 @@
     currentUser: 1
   }, 
   ui: {
-    modal: 'createPost' 
+    modal: "createPost" 
   },
   errors: {
     login: ["Couldn't find a LinkedIn account associated with this email. Please try again."],
@@ -173,7 +173,7 @@
     education: ["Please enter a school name."],
   }
 }
-// Modal: ["experience", "education", "createPost", "editPhoto","postPhoto", "about"]
+// Modal: ["intro", "experience", "education", "createPost", "editPhoto","postPhoto", "about"]
 // Login: ["Please enter a valid username", "Couldn't find a LinkedIn account associated with this email. Please try again.", "Please enter a password", "That's not the right password."]
 // Experiences: ["Please enter your title.", "Please enter a company name.", "Please enter a start date."]
 // Education: ["Please enter a school name."]
