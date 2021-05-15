@@ -76,7 +76,7 @@
 |     column_name     | data_type |             details            |
 |:-------------------:|:---------:|:------------------------------:|
 |         `id`        |  integer  |      not null, primary key     |
-|        `body`       |    text   |            not null            |
+|        `body`       |    text   |                                |
 |      `user_id`      |  integer  | not null, indexed, foreign key |
 |      `post_id`      |  integer  | not null, indexed, foreign key |
 | `parent_comment_id` |  integer  |      indexed, foreign key      |
@@ -87,6 +87,7 @@
 * `user_id` references `users` 
 * `post_id` references `posts`
 * `parent_comment_id` references `comments`
+* users may comment text or photo/video
 
 ## `likes`
 |   column_name   | data_type |             details            |
