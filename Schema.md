@@ -102,7 +102,7 @@
 * index on `user_id` & `likeable_id`
 * `user_id` references `users` 
 * `likeable_id` references `posts` or `comments`
-* `likeable_type` values will be `post` or `comment`
+* `likeable_type` values will be `Post` or `Comment`
 
 ## `connections`
 |   column_name  | data_type |             details            |
