@@ -9,7 +9,7 @@
 
 ### 3. Posts (1 Day)
 * User can make/view posts on the home page
-* User can tag other users on the posts
+* User can edit their post
 
 ### 4. Connecting w/ Others (2 Days)
 * User can connect with other users
@@ -20,7 +20,7 @@
 ### 5. Likes/Comments (1 Day)
 * User may like or comment on posts
 * User may also like or reply to comments
-* User may tag other users in comments
+* User may edit their comment
 
 ### 6. Profile (2 Days)
 * User may add/edit a profile picture, personal information, experiences & interests
